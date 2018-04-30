@@ -14,4 +14,4 @@ TODO nginx
 1. Clone Phagrancy - `git clone https://github.com/syntacticvexation/phagrancy.git`
 2. Run `composer install` within the Phagrancy application directory
 3. Create a Phagrancy data directory for storage of Vagrant boxes
-4. Within the root of the Phagrancy directory, create a .env file. Requirements and format are here.
+4. Within the root of the Phagrancy directory, create a .env file. Requirements and format are [[here|.env-Configuration-File]].
