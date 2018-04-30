@@ -10,4 +10,8 @@ Refer to the sidebar.
 
 The original Phagrancy project is located [here](https://github.com/dlundgren/phagrancy).
 
+## Credits
+
+Phagrancy is developed by [dlundgren](https://github.com/dlundgren) and is based off of the [Vagrancy](https://github.com/ryandoyle/vagrancy) project, but has been updated for current packer releases. This is a fork of [dlundgren](https://github.com/dlundgren)'s project.
+
 
