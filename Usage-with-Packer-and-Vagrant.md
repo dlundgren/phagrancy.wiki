@@ -27,7 +27,7 @@ Add something like the following to your `.json` Packer file. For Packer version
 ```
 ## Vagrant
 
-To use a Phagrancy-hosted box with Vagrant both ATLAS_URL (FIXME) and VAGRANT_SERVER_URL must be set. This can be set as an environment variable *or* as part of the `Vagrantfile`. Here is an example `Vagrantfile` with the server URL and API token set.
+To use a Phagrancy-hosted box with Vagrant both ATLAS_TOKEN and VAGRANT_SERVER_URL must be set. This can be set as an environment variable *or* as part of the `Vagrantfile`. Here is an example `Vagrantfile` with the server URL and API token set.
 ```ruby
 ENV['VAGRANT_SERVER_URL'] = 'http://<phagrancy-server>'
 ENV['ATLAS_TOKEN'] = 'badpassword'
