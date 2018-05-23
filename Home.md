@@ -1,7 +1,16 @@
-Welcome to the phagrancy wiki!
+## What is Phagrancy?
 
-### Issues with apache + fcgid
+Phagrancy implements a self-hosted subset of Vagrant Cloud. It allows you to build images in Packer, publish them and then share the images with your co-workers via Vagrant, all on-premise.
 
-This impacts Ubuntu, and potentially other Linux distributions.
+## Documentation
 
-Check `sysctl vm.max_map_count` if it is set to 65530 then you should increase this to 16777210. The default of 65530 is effectively 512MB which will cause "Unexpected Error EOF" from packer.
+Refer to the sidebar.
+
+## Questions or need help?
+
+The original Phagrancy project is located [here](https://github.com/dlundgren/phagrancy).
+
+## Credits
+
+Phagrancy is developed by [dlundgren](https://github.com/dlundgren) and is based off of the [Vagrancy](https://github.com/ryandoyle/vagrancy) project, but has been updated for current packer releases. 
+
