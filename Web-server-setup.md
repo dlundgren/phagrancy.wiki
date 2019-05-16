@@ -20,6 +20,7 @@ catch_workers_output = yes
 ```<VirtualHost *:80>
     DocumentRoot /srv/www/phagrancy/web
     <Directory /srv/www/phagracny/web>
+        SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
         <FilesMatch "\.php$">
             SetHandler "proxy:fcgi://127.0.0.1:9000"
         </FilesMatch>
